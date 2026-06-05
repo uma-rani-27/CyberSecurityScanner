@@ -1,0 +1,19 @@
+{
+    "target": "127.0.0.1",
+    "open_ports": [
+        {
+            "port": 135,
+            "service": "epmap"
+        },
+        {
+            "port": 445,
+            "service": "microsoft-ds"
+        }
+    ],
+    "vulnerabilities": [
+        {
+            "port": 445,
+            "warning": "SMB port exposed"
+        }
+    ]
+}
